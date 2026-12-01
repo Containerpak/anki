@@ -4,7 +4,7 @@
   "name": "Anki",
   "description": "Study with spaced-repetition flash cards.",
   "version": "26.09",
-  "image": "ghcr.io/containerpak/anki@sha256:0d007b549e317593e65cead61d9b86e7d5c60957b05a85d2d414ab50066acf06",
+  "image": "ghcr.io/containerpak/anki@sha256:c097a8b2cf8f6e37ad1eaeab1e7c4a92acb8c2ace8b40d41d5e8ed83e10240ec",
   "binaries": [
     "/usr/bin/anki"
   ],
